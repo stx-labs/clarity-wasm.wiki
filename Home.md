@@ -1,0 +1,135 @@
+## Implementation Status
+- Total: 68 / 131 ![52%](https://progress-bar.dev/52)
+  - Functions: 56 / 119 ![47%](https://progress-bar.dev/47)
+    - [x] `*`
+    - [x] `+`
+    - [x] `-`
+    - [x] `/`
+    - [x] `<`
+    - [x] `<=`
+    - [x] `>`
+    - [x] `>=`
+    - [ ] `and`
+    - [ ] `append`
+    - [x] `as-contract`
+    - [ ] `as-max-len?`
+    - [ ] `asserts!`
+    - [ ] `at-block`
+    - [x] `begin`
+    - [x] `bit-and`
+    - [x] `bit-not`
+    - [x] `bit-or`
+    - [x] `bit-shift-left`
+    - [x] `bit-shift-right`
+    - [x] `bit-xor`
+    - [ ] `buff-to-int-be`
+    - [ ] `buff-to-int-le`
+    - [ ] `buff-to-uint-be`
+    - [ ] `buff-to-uint-le`
+    - [x] `concat`
+    - [ ] `contract-call?`
+    - [ ] `contract-of`
+    - [ ] `default-to`
+    - [x] `define-constant`
+    - [x] `define-data-var`
+    - [x] `define-fungible-token`
+    - [x] `define-map`
+    - [x] `define-non-fungible-token`
+    - [x] `define-private`
+    - [x] `define-public`
+    - [x] `define-read-only`
+    - [ ] `define-trait`
+    - [ ] `element-at`
+    - [ ] `element-at?`
+    - [x] `err`
+    - [ ] `filter`
+    - [x] `fold`
+    - [ ] `from-consensus-buff?`
+    - [x] `ft-burn?`
+    - [x] `ft-get-balance`
+    - [x] `ft-get-supply`
+    - [x] `ft-mint?`
+    - [x] `ft-transfer?`
+    - [ ] `get`
+    - [x] `get-block-info?`
+    - [ ] `get-burn-block-info?`
+    - [ ] `hash160`
+    - [ ] `if`
+    - [ ] `impl-trait`
+    - [ ] `index-of`
+    - [ ] `index-of?`
+    - [ ] `int-to-ascii`
+    - [ ] `int-to-utf8`
+    - [ ] `is-eq`
+    - [ ] `is-err`
+    - [ ] `is-none`
+    - [ ] `is-ok`
+    - [ ] `is-some`
+    - [ ] `is-standard`
+    - [ ] `keccak256`
+    - [ ] `len`
+    - [ ] `let`
+    - [x] `list`
+    - [x] `log2`
+    - [ ] `map`
+    - [x] `map-delete`
+    - [x] `map-get?`
+    - [x] `map-insert`
+    - [x] `map-set`
+    - [ ] `match`
+    - [ ] `merge`
+    - [x] `mod`
+    - [x] `nft-burn?`
+    - [x] `nft-get-owner?`
+    - [x] `nft-mint?`
+    - [x] `nft-transfer?`
+    - [ ] `not`
+    - [x] `ok`
+    - [ ] `or`
+    - [x] `pow`
+    - [ ] `principal-construct?`
+    - [ ] `principal-destruct?`
+    - [ ] `principal-of?`
+    - [ ] `print`
+    - [ ] `replace-at?`
+    - [ ] `secp256k1-recover?`
+    - [ ] `secp256k1-verify`
+    - [ ] `sha256`
+    - [ ] `sha512`
+    - [ ] `sha512/256`
+    - [ ] `slice?`
+    - [x] `some`
+    - [x] `sqrti`
+    - [ ] `string-to-int?`
+    - [ ] `string-to-uint?`
+    - [x] `stx-account`
+    - [x] `stx-burn?`
+    - [x] `stx-get-balance`
+    - [x] `stx-transfer-memo?`
+    - [x] `stx-transfer?`
+    - [ ] `to-consensus-buff?`
+    - [ ] `to-int`
+    - [ ] `to-uint`
+    - [ ] `try!`
+    - [ ] `tuple`
+    - [ ] `unwrap!`
+    - [ ] `unwrap-err!`
+    - [ ] `unwrap-err-panic`
+    - [x] `unwrap-panic`
+    - [ ] `use-trait`
+    - [x] `var-get`
+    - [x] `var-set`
+    - [ ] `xor`
+  - Variables: 12/12 ![100%](https://progress-bar.dev/100)
+    - [x] `block-height`
+    - [x] `burn-block-height`
+    - [x] `chain-id`
+    - [x] `contract-caller`
+    - [x] `false`
+    - [x] `is-in-mainnet`
+    - [x] `is-in-regtest`
+    - [x] `none`
+    - [x] `stx-liquid-supply`
+    - [x] `true`
+    - [x] `tx-sender`
+    - [x] `tx-sponsor?`
