@@ -1,3 +1,7 @@
+![GitHub contributors](https://img.shields.io/github/contributors/stacks-network/clarity-wasm)
+![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/stacks-network/clarity-wasm?color=ddf56d)
+![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/stacks-network/clarity-wasm?color=ddf56d)
+
 ## Implementation Status
 - Total: 68 / 131 ![52%](https://progress-bar.dev/52)
   - Functions: 56 / 119 ![47%](https://progress-bar.dev/47)
