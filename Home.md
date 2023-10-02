@@ -3,7 +3,92 @@
 ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/stacks-network/clarity-wasm?color=ddf56d)
 
 ## Implementation Status
-- Total: 68 / 131 ![52%](https://progress-bar.dev/52)
+### For Boot Contracts
+  - Functions: 43/72 ![61%](https://progress-bar.dev/61)
+    - [x] `*`
+    - [x] `+`
+    - [x] `-`
+    - [x] `/`
+    - [x] `<`
+    - [x] `<=`
+    - [x] `>`
+    - [x] `>=`
+    - [ ] `and`
+    - [ ] `append`
+    - [x] `as-contract`
+    - [ ] `as-max-len?`
+    - [ ] `asserts!`
+    - [x] `begin`
+    - [ ] `buff-to-uint-be`
+    - [x] `concat`
+    - [ ] `default-to`
+    - [x] `define-constant`
+    - [x] `define-data-var`
+    - [x] `define-fungible-token`
+    - [x] `define-map`
+    - [x] `define-non-fungible-token`
+    - [x] `define-private`
+    - [x] `define-public`
+    - [x] `define-read-only`
+    - [ ] `element-at`
+    - [x] `err`
+    - [ ] `filter`
+    - [x] `fold`
+    - [x] `ft-mint?`
+    - [x] `ft-transfer?`
+    - [ ] `get`
+    - [x] `get-block-info?`
+    - [ ] `hash160`
+    - [ ] `if`
+    - [ ] `is-eq`
+    - [ ] `is-none`
+    - [ ] `is-some`
+    - [ ] `len`
+    - [ ] `let`
+    - [x] `list`
+    - [x] `log2`
+    - [x] `map-delete`
+    - [x] `map-get?`
+    - [x] `map-insert`
+    - [x] `map-set`
+    - [ ] `match`
+    - [ ] `merge`
+    - [x] `nft-get-owner?`
+    - [x] `nft-mint?`
+    - [x] `nft-transfer?`
+    - [ ] `not`
+    - [x] `ok`
+    - [ ] `or`
+    - [x] `pow`
+    - [ ] `print`
+    - [ ] `replace-at?`
+    - [ ] `slice?`
+    - [x] `some`
+    - [x] `stx-account`
+    - [x] `stx-burn?`
+    - [x] `stx-get-balance`
+    - [x] `stx-transfer?`
+    - [ ] `try!`
+    - [ ] `tuple`
+    - [ ] `unwrap!`
+    - [x] `unwrap-panic`
+    - [x] `var-get`
+    - [x] `var-set`
+    - [ ] `xor`
+  - Variables: 12/12 ![100%](https://progress-bar.dev/100)
+    - [x] `block-height`
+    - [x] `burn-block-height`
+    - [x] `chain-id`
+    - [x] `contract-caller`
+    - [x] `false`
+    - [x] `is-in-mainnet`
+    - [x] `is-in-regtest`
+    - [x] `none`
+    - [x] `stx-liquid-supply`
+    - [x] `true`
+    - [x] `tx-sender`
+    - [x] `tx-sponsor?`
+### Total: 68 / 131 ![52%](https://progress-bar.dev/52)
   - Functions: 56 / 119 ![47%](https://progress-bar.dev/47)
     - [x] `*`
     - [x] `+`
