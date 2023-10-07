@@ -22,4 +22,4 @@
   - All of the not-yet-implemented expressions need unit tests
     - This will greatly speed up development on those new implementations and would be my #1 request
   - All of the implemented tests could use more thorough testing
-    - It would be great to define a set of contracts written in a way that we could use clarity contract property testing like @moodmosaic has implemented [here](https://github.com/Trust-Machines/stacks-sbtc/issues/691)
+    - It would be great to define a set of contracts written in a way that we could use clarity contract property testing like @moodmosaic has implemented [here](https://github.com/stacks-network/sbtc/pull/152)
