@@ -4,7 +4,7 @@
 
 ## Implementation Status
 ### For Boot Contracts
-  - Functions: 43/72 ![61%](https://progress-bar.dev/61)
+  - Functions: 44/72 ![61%](https://progress-bar.dev/61)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -60,7 +60,7 @@
     - [x] `ok`
     - [ ] `or`
     - [x] `pow`
-    - [ ] `print`
+    - [x] `print`
     - [ ] `replace-at?`
     - [ ] `slice?`
     - [x] `some`
@@ -88,8 +88,8 @@
     - [x] `true`
     - [x] `tx-sender`
     - [x] `tx-sponsor?`
-### Total: 68 / 131 ![52%](https://progress-bar.dev/52)
-  - Functions: 56 / 119 ![47%](https://progress-bar.dev/47)
+### Total: 71 / 131 ![54%](https://progress-bar.dev/54)
+  - Functions: 59 / 119 ![50%](https://progress-bar.dev/50)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -142,7 +142,7 @@
     - [ ] `get`
     - [x] `get-block-info?`
     - [ ] `get-burn-block-info?`
-    - [ ] `hash160`
+    - [x] `hash160`
     - [ ] `if`
     - [ ] `impl-trait`
     - [ ] `index-of`
@@ -179,11 +179,11 @@
     - [ ] `principal-construct?`
     - [ ] `principal-destruct?`
     - [ ] `principal-of?`
-    - [ ] `print`
+    - [x] `print`
     - [ ] `replace-at?`
     - [ ] `secp256k1-recover?`
     - [ ] `secp256k1-verify`
-    - [ ] `sha256`
+    - [x] `sha256`
     - [ ] `sha512`
     - [ ] `sha512/256`
     - [ ] `slice?`
