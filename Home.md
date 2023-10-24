@@ -3,8 +3,8 @@
 ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/stacks-network/clarity-wasm?color=ddf56d)
 
 ## Implementation Status
-### For Boot Contracts
-  - Functions: 44/72 ![61%](https://progress-bar.dev/61)
+### For Boot Contracts: 65 / 82 ![79%](https://progress-bar.dev/79)
+  - Functions: 53/70 ![76%](https://progress-bar.dev/76)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -14,9 +14,9 @@
     - [x] `>`
     - [x] `>=`
     - [ ] `and`
-    - [ ] `append`
+    - [x] `append`
     - [x] `as-contract`
-    - [ ] `as-max-len?`
+    - [x] `as-max-len?`
     - [ ] `asserts!`
     - [x] `begin`
     - [ ] `buff-to-uint-be`
@@ -30,20 +30,20 @@
     - [x] `define-private`
     - [x] `define-public`
     - [x] `define-read-only`
-    - [ ] `element-at`
+    - [x] `element-at`
     - [x] `err`
     - [ ] `filter`
     - [x] `fold`
     - [x] `ft-mint?`
     - [x] `ft-transfer?`
-    - [ ] `get`
+    - [x] `get`
     - [x] `get-block-info?`
-    - [ ] `hash160`
+    - [x] `hash160`
     - [ ] `if`
     - [ ] `is-eq`
     - [ ] `is-none`
     - [ ] `is-some`
-    - [ ] `len`
+    - [x] `len`
     - [ ] `let`
     - [x] `list`
     - [x] `log2`
@@ -52,7 +52,7 @@
     - [x] `map-insert`
     - [x] `map-set`
     - [ ] `match`
-    - [ ] `merge`
+    - [x] `merge`
     - [x] `nft-get-owner?`
     - [x] `nft-mint?`
     - [x] `nft-transfer?`
@@ -61,7 +61,7 @@
     - [ ] `or`
     - [x] `pow`
     - [x] `print`
-    - [ ] `replace-at?`
+    - [x] `replace-at?`
     - [ ] `slice?`
     - [x] `some`
     - [x] `stx-account`
@@ -69,7 +69,7 @@
     - [x] `stx-get-balance`
     - [x] `stx-transfer?`
     - [ ] `try!`
-    - [ ] `tuple`
+    - [x] `tuple`
     - [ ] `unwrap!`
     - [x] `unwrap-panic`
     - [x] `var-get`
@@ -88,8 +88,8 @@
     - [x] `true`
     - [x] `tx-sender`
     - [x] `tx-sponsor?`
-### Total: 71 / 131 ![54%](https://progress-bar.dev/54)
-  - Functions: 59 / 119 ![50%](https://progress-bar.dev/50)
+### Total: 80 / 131 ![61%](https://progress-bar.dev/61)
+  - Functions: 68 / 119 ![57%](https://progress-bar.dev/57)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -99,9 +99,9 @@
     - [x] `>`
     - [x] `>=`
     - [ ] `and`
-    - [ ] `append`
+    - [x] `append`
     - [x] `as-contract`
-    - [ ] `as-max-len?`
+    - [x] `as-max-len?`
     - [ ] `asserts!`
     - [ ] `at-block`
     - [x] `begin`
@@ -128,8 +128,8 @@
     - [x] `define-public`
     - [x] `define-read-only`
     - [ ] `define-trait`
-    - [ ] `element-at`
-    - [ ] `element-at?`
+    - [x] `element-at`
+    - [x] `element-at?`
     - [x] `err`
     - [ ] `filter`
     - [x] `fold`
@@ -139,7 +139,7 @@
     - [x] `ft-get-supply`
     - [x] `ft-mint?`
     - [x] `ft-transfer?`
-    - [ ] `get`
+    - [x] `get`
     - [x] `get-block-info?`
     - [ ] `get-burn-block-info?`
     - [x] `hash160`
@@ -156,7 +156,7 @@
     - [ ] `is-some`
     - [ ] `is-standard`
     - [ ] `keccak256`
-    - [ ] `len`
+    - [x] `len`
     - [ ] `let`
     - [x] `list`
     - [x] `log2`
@@ -166,7 +166,7 @@
     - [x] `map-insert`
     - [x] `map-set`
     - [ ] `match`
-    - [ ] `merge`
+    - [x] `merge`
     - [x] `mod`
     - [x] `nft-burn?`
     - [x] `nft-get-owner?`
@@ -180,7 +180,7 @@
     - [ ] `principal-destruct?`
     - [ ] `principal-of?`
     - [x] `print`
-    - [ ] `replace-at?`
+    - [x] `replace-at?`
     - [ ] `secp256k1-recover?`
     - [ ] `secp256k1-verify`
     - [x] `sha256`
@@ -200,7 +200,7 @@
     - [ ] `to-int`
     - [ ] `to-uint`
     - [ ] `try!`
-    - [ ] `tuple`
+    - [x] `tuple`
     - [ ] `unwrap!`
     - [ ] `unwrap-err!`
     - [ ] `unwrap-err-panic`
