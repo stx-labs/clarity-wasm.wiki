@@ -3,8 +3,8 @@
 ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/stacks-network/clarity-wasm?color=ddf56d)
 
 ## Implementation Status
-### For Boot Contracts: 65 / 82 ![79%](https://progress-bar.dev/79)
-  - Functions: 53/70 ![76%](https://progress-bar.dev/76)
+### For Boot Contracts: 70 / 82 ![85%](https://progress-bar.dev/85)
+  - Functions: 58/70 ![83%](https://progress-bar.dev/83)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -19,7 +19,7 @@
     - [x] `as-max-len?`
     - [ ] `asserts!`
     - [x] `begin`
-    - [ ] `buff-to-uint-be`
+    - [x] `buff-to-uint-be`
     - [x] `concat`
     - [ ] `default-to`
     - [x] `define-constant`
@@ -40,7 +40,7 @@
     - [x] `get-block-info?`
     - [x] `hash160`
     - [ ] `if`
-    - [ ] `is-eq`
+    - [x] `is-eq`
     - [ ] `is-none`
     - [ ] `is-some`
     - [x] `len`
@@ -56,13 +56,13 @@
     - [x] `nft-get-owner?`
     - [x] `nft-mint?`
     - [x] `nft-transfer?`
-    - [ ] `not`
+    - [x] `not`
     - [x] `ok`
     - [ ] `or`
     - [x] `pow`
     - [x] `print`
     - [x] `replace-at?`
-    - [ ] `slice?`
+    - [x] `slice?`
     - [x] `some`
     - [x] `stx-account`
     - [x] `stx-burn?`
@@ -74,7 +74,7 @@
     - [x] `unwrap-panic`
     - [x] `var-get`
     - [x] `var-set`
-    - [ ] `xor`
+    - [x] `xor`
   - Variables: 12/12 ![100%](https://progress-bar.dev/100)
     - [x] `block-height`
     - [x] `burn-block-height`
@@ -88,8 +88,8 @@
     - [x] `true`
     - [x] `tx-sender`
     - [x] `tx-sponsor?`
-### Total: 80 / 131 ![61%](https://progress-bar.dev/61)
-  - Functions: 68 / 119 ![57%](https://progress-bar.dev/57)
+### Total: 90 / 131 ![69%](https://progress-bar.dev/69)
+  - Functions: 78 / 119 ![66%](https://progress-bar.dev/66)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -111,12 +111,12 @@
     - [x] `bit-shift-left`
     - [x] `bit-shift-right`
     - [x] `bit-xor`
-    - [ ] `buff-to-int-be`
-    - [ ] `buff-to-int-le`
-    - [ ] `buff-to-uint-be`
-    - [ ] `buff-to-uint-le`
+    - [x] `buff-to-int-be`
+    - [x] `buff-to-int-le`
+    - [x] `buff-to-uint-be`
+    - [x] `buff-to-uint-le`
     - [x] `concat`
-    - [ ] `contract-call?`
+    - [x] `contract-call?`
     - [ ] `contract-of`
     - [ ] `default-to`
     - [x] `define-constant`
@@ -149,7 +149,7 @@
     - [ ] `index-of?`
     - [ ] `int-to-ascii`
     - [ ] `int-to-utf8`
-    - [ ] `is-eq`
+    - [x] `is-eq`
     - [ ] `is-err`
     - [ ] `is-none`
     - [ ] `is-ok`
@@ -172,7 +172,7 @@
     - [x] `nft-get-owner?`
     - [x] `nft-mint?`
     - [x] `nft-transfer?`
-    - [ ] `not`
+    - [x] `not`
     - [x] `ok`
     - [ ] `or`
     - [x] `pow`
@@ -186,7 +186,7 @@
     - [x] `sha256`
     - [ ] `sha512`
     - [ ] `sha512/256`
-    - [ ] `slice?`
+    - [x] `slice?`
     - [x] `some`
     - [x] `sqrti`
     - [ ] `string-to-int?`
@@ -203,12 +203,12 @@
     - [x] `tuple`
     - [ ] `unwrap!`
     - [ ] `unwrap-err!`
-    - [ ] `unwrap-err-panic`
+    - [x] `unwrap-err-panic`
     - [x] `unwrap-panic`
     - [ ] `use-trait`
     - [x] `var-get`
     - [x] `var-set`
-    - [ ] `xor`
+    - [x] `xor`
   - Variables: 12/12 ![100%](https://progress-bar.dev/100)
     - [x] `block-height`
     - [x] `burn-block-height`
