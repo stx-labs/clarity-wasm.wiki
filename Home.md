@@ -3,8 +3,8 @@
 ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/stacks-network/clarity-wasm?color=ddf56d)
 
 ## Implementation Status
-### For Boot Contracts: 70 / 82 ![85%](https://progress-bar.dev/85)
-  - Functions: 58/70 ![83%](https://progress-bar.dev/83)
+### For Boot Contracts: 73 / 82 ![89%](https://progress-bar.dev/89)
+  - Functions: 61/70 ![87%](https://progress-bar.dev/87)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -41,10 +41,10 @@
     - [x] `hash160`
     - [ ] `if`
     - [x] `is-eq`
-    - [ ] `is-none`
-    - [ ] `is-some`
+    - [x] `is-none`
+    - [x] `is-some`
     - [x] `len`
-    - [ ] `let`
+    - [x] `let`
     - [x] `list`
     - [x] `log2`
     - [x] `map-delete`
@@ -88,8 +88,8 @@
     - [x] `true`
     - [x] `tx-sender`
     - [x] `tx-sponsor?`
-### Total: 90 / 131 ![69%](https://progress-bar.dev/69)
-  - Functions: 78 / 119 ![66%](https://progress-bar.dev/66)
+### Total: 95 / 131 ![73%](https://progress-bar.dev/73)
+  - Functions: 83 / 119 ![70%](https://progress-bar.dev/70)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -150,14 +150,14 @@
     - [ ] `int-to-ascii`
     - [ ] `int-to-utf8`
     - [x] `is-eq`
-    - [ ] `is-err`
-    - [ ] `is-none`
-    - [ ] `is-ok`
-    - [ ] `is-some`
+    - [x] `is-err`
+    - [x] `is-none`
+    - [x] `is-ok`
+    - [x] `is-some`
     - [ ] `is-standard`
     - [ ] `keccak256`
     - [x] `len`
-    - [ ] `let`
+    - [x] `let`
     - [x] `list`
     - [x] `log2`
     - [ ] `map`
