@@ -3,8 +3,8 @@
 ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/stacks-network/clarity-wasm?color=ddf56d)
 
 ## Implementation Status
-### For Boot Contracts: 73 / 82 ![89%](https://progress-bar.dev/89)
-  - Functions: 61/70 ![87%](https://progress-bar.dev/87)
+### For Boot Contracts: 76 / 82 ![93%](https://progress-bar.dev/93)
+  - Functions: 64/70 ![91%](https://progress-bar.dev/91)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -21,7 +21,7 @@
     - [x] `begin`
     - [x] `buff-to-uint-be`
     - [x] `concat`
-    - [ ] `default-to`
+    - [x] `default-to`
     - [x] `define-constant`
     - [x] `define-data-var`
     - [x] `define-fungible-token`
@@ -32,14 +32,14 @@
     - [x] `define-read-only`
     - [x] `element-at`
     - [x] `err`
-    - [ ] `filter`
+    - [x] `filter`
     - [x] `fold`
     - [x] `ft-mint?`
     - [x] `ft-transfer?`
     - [x] `get`
     - [x] `get-block-info?`
     - [x] `hash160`
-    - [ ] `if`
+    - [x] `if`
     - [x] `is-eq`
     - [x] `is-none`
     - [x] `is-some`
@@ -88,8 +88,8 @@
     - [x] `true`
     - [x] `tx-sender`
     - [x] `tx-sponsor?`
-### Total: 95 / 131 ![73%](https://progress-bar.dev/73)
-  - Functions: 83 / 119 ![70%](https://progress-bar.dev/70)
+### Total: 105 / 131 ![80%](https://progress-bar.dev/80)
+  - Functions: 93 / 119 ![78%](https://progress-bar.dev/78)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -117,8 +117,8 @@
     - [x] `buff-to-uint-le`
     - [x] `concat`
     - [x] `contract-call?`
-    - [ ] `contract-of`
-    - [ ] `default-to`
+    - [x] `contract-of`
+    - [x] `default-to`
     - [x] `define-constant`
     - [x] `define-data-var`
     - [x] `define-fungible-token`
@@ -127,11 +127,11 @@
     - [x] `define-private`
     - [x] `define-public`
     - [x] `define-read-only`
-    - [ ] `define-trait`
+    - [x] `define-trait`
     - [x] `element-at`
     - [x] `element-at?`
     - [x] `err`
-    - [ ] `filter`
+    - [x] `filter`
     - [x] `fold`
     - [ ] `from-consensus-buff?`
     - [x] `ft-burn?`
@@ -141,10 +141,10 @@
     - [x] `ft-transfer?`
     - [x] `get`
     - [x] `get-block-info?`
-    - [ ] `get-burn-block-info?`
+    - [x] `get-burn-block-info?`
     - [x] `hash160`
-    - [ ] `if`
-    - [ ] `impl-trait`
+    - [x] `if`
+    - [x] `impl-trait`
     - [ ] `index-of`
     - [ ] `index-of?`
     - [ ] `int-to-ascii`
@@ -197,15 +197,15 @@
     - [x] `stx-transfer-memo?`
     - [x] `stx-transfer?`
     - [ ] `to-consensus-buff?`
-    - [ ] `to-int`
-    - [ ] `to-uint`
+    - [x] `to-int`
+    - [x] `to-uint`
     - [ ] `try!`
     - [x] `tuple`
     - [ ] `unwrap!`
     - [ ] `unwrap-err!`
     - [x] `unwrap-err-panic`
     - [x] `unwrap-panic`
-    - [ ] `use-trait`
+    - [x] `use-trait`
     - [x] `var-get`
     - [x] `var-set`
     - [x] `xor`
