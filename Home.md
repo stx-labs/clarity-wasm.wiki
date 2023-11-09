@@ -1,6 +1,7 @@
 ![GitHub contributors](https://img.shields.io/github/contributors/stacks-network/clarity-wasm)
 ![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/stacks-network/clarity-wasm?color=ddf56d)
 ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/stacks-network/clarity-wasm?color=ddf56d)
+[![codecov](https://codecov.io/gh/stacks-network/clarity-wasm/graph/badge.svg?token=WtR78mrRYT)](https://codecov.io/gh/stacks-network/clarity-wasm)
 
 ## Implementation Status
 ### For Boot Contracts: 76 / 82 ![93%](https://progress-bar.dev/93)
