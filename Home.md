@@ -91,8 +91,8 @@
     - [x] `true`
     - [x] `tx-sender`
     - [x] `tx-sponsor?`
-### Total: 105 / 131 ![80%](https://progress-bar.dev/80)
-  - Functions: 93 / 119 ![78%](https://progress-bar.dev/78)
+### Total: 111 / 131 ![85%](https://progress-bar.dev/85)
+  - Functions: 99 / 119 ![83%](https://progress-bar.dev/83)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -106,7 +106,7 @@
     - [x] `as-contract`
     - [x] `as-max-len?`
     - [ ] `asserts!`
-    - [ ] `at-block`
+    - [x] `at-block`
     - [x] `begin`
     - [x] `bit-and`
     - [x] `bit-not`
@@ -158,7 +158,7 @@
     - [x] `is-ok`
     - [x] `is-some`
     - [ ] `is-standard`
-    - [ ] `keccak256`
+    - [x] `keccak256`
     - [x] `len`
     - [x] `let`
     - [x] `list`
@@ -184,11 +184,11 @@
     - [ ] `principal-of?`
     - [x] `print`
     - [x] `replace-at?`
-    - [ ] `secp256k1-recover?`
-    - [ ] `secp256k1-verify`
+    - [x] `secp256k1-recover?`
+    - [x] `secp256k1-verify`
     - [x] `sha256`
-    - [ ] `sha512`
-    - [ ] `sha512/256`
+    - [x] `sha512`
+    - [x] `sha512/256`
     - [x] `slice?`
     - [x] `some`
     - [x] `sqrti`
