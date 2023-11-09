@@ -3,6 +3,8 @@
 ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed/stacks-network/clarity-wasm?color=ddf56d)
 [![codecov](https://codecov.io/gh/stacks-network/clarity-wasm/graph/badge.svg?token=WtR78mrRYT)](https://codecov.io/gh/stacks-network/clarity-wasm)
 
+![clarity-wasm-logo](https://github.com/stacks-network/clarity-wasm/assets/1473715/7dc41803-9595-44dc-8dc0-30a9c803dafc)
+
 ## Implementation Status
 ### For Boot Contracts: 76 / 82 ![93%](https://progress-bar.dev/93)
   - Functions: 64/70 ![91%](https://progress-bar.dev/91)
