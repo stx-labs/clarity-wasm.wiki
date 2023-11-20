@@ -6,8 +6,8 @@
 ![clarity-wasm-logo](https://github.com/stacks-network/clarity-wasm/assets/1473715/7dc41803-9595-44dc-8dc0-30a9c803dafc)
 
 ## Implementation Status
-### For Boot Contracts: 76 / 82 ![93%](https://progress-bar.dev/93)
-  - Functions: 64/70 ![91%](https://progress-bar.dev/91)
+### For Boot Contracts: 78 / 82 ![95%](https://progress-bar.dev/95)
+  - Functions: 66/70 ![94%](https://progress-bar.dev/94)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -16,7 +16,7 @@
     - [x] `<=`
     - [x] `>`
     - [x] `>=`
-    - [ ] `and`
+    - [x] `and`
     - [x] `append`
     - [x] `as-contract`
     - [x] `as-max-len?`
@@ -61,7 +61,7 @@
     - [x] `nft-transfer?`
     - [x] `not`
     - [x] `ok`
-    - [ ] `or`
+    - [x] `or`
     - [x] `pow`
     - [x] `print`
     - [x] `replace-at?`
@@ -91,8 +91,8 @@
     - [x] `true`
     - [x] `tx-sender`
     - [x] `tx-sponsor?`
-### Total: 111 / 131 ![85%](https://progress-bar.dev/85)
-  - Functions: 99 / 119 ![83%](https://progress-bar.dev/83)
+### Total: 120 / 131 ![92%](https://progress-bar.dev/92)
+  - Functions: 108 / 119 ![91%](https://progress-bar.dev/91)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -101,7 +101,7 @@
     - [x] `<=`
     - [x] `>`
     - [x] `>=`
-    - [ ] `and`
+    - [x] `and`
     - [x] `append`
     - [x] `as-contract`
     - [x] `as-max-len?`
@@ -150,14 +150,14 @@
     - [x] `impl-trait`
     - [ ] `index-of`
     - [ ] `index-of?`
-    - [ ] `int-to-ascii`
+    - [x] `int-to-ascii`
     - [ ] `int-to-utf8`
     - [x] `is-eq`
     - [x] `is-err`
     - [x] `is-none`
     - [x] `is-ok`
     - [x] `is-some`
-    - [ ] `is-standard`
+    - [x] `is-standard`
     - [x] `keccak256`
     - [x] `len`
     - [x] `let`
@@ -177,11 +177,11 @@
     - [x] `nft-transfer?`
     - [x] `not`
     - [x] `ok`
-    - [ ] `or`
+    - [x] `or`
     - [x] `pow`
-    - [ ] `principal-construct?`
-    - [ ] `principal-destruct?`
-    - [ ] `principal-of?`
+    - [x] `principal-construct?`
+    - [x] `principal-destruct?`
+    - [x] `principal-of?`
     - [x] `print`
     - [x] `replace-at?`
     - [x] `secp256k1-recover?`
@@ -192,8 +192,8 @@
     - [x] `slice?`
     - [x] `some`
     - [x] `sqrti`
-    - [ ] `string-to-int?`
-    - [ ] `string-to-uint?`
+    - [x] `string-to-int?`
+    - [x] `string-to-uint?`
     - [x] `stx-account`
     - [x] `stx-burn?`
     - [x] `stx-get-balance`
