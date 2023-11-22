@@ -6,91 +6,7 @@
 ![clarity-wasm-logo](https://github.com/stacks-network/clarity-wasm/assets/1473715/7dc41803-9595-44dc-8dc0-30a9c803dafc)
 
 ## Implementation Status
-### For Boot Contracts: 79 / 82 ![96%](https://progress-bar.dev/96)
-  - Functions: 67/70 ![96%](https://progress-bar.dev/96)
-    - [x] `*`
-    - [x] `+`
-    - [x] `-`
-    - [x] `/`
-    - [x] `<`
-    - [x] `<=`
-    - [x] `>`
-    - [x] `>=`
-    - [x] `and`
-    - [x] `append`
-    - [x] `as-contract`
-    - [x] `as-max-len?`
-    - [ ] `asserts!`
-    - [x] `begin`
-    - [x] `buff-to-uint-be`
-    - [x] `concat`
-    - [x] `default-to`
-    - [x] `define-constant`
-    - [x] `define-data-var`
-    - [x] `define-fungible-token`
-    - [x] `define-map`
-    - [x] `define-non-fungible-token`
-    - [x] `define-private`
-    - [x] `define-public`
-    - [x] `define-read-only`
-    - [x] `element-at`
-    - [x] `err`
-    - [x] `filter`
-    - [x] `fold`
-    - [x] `ft-mint?`
-    - [x] `ft-transfer?`
-    - [x] `get`
-    - [x] `get-block-info?`
-    - [x] `hash160`
-    - [x] `if`
-    - [x] `is-eq`
-    - [x] `is-none`
-    - [x] `is-some`
-    - [x] `len`
-    - [x] `let`
-    - [x] `list`
-    - [x] `log2`
-    - [x] `map-delete`
-    - [x] `map-get?`
-    - [x] `map-insert`
-    - [x] `map-set`
-    - [x] `match`
-    - [x] `merge`
-    - [x] `nft-get-owner?`
-    - [x] `nft-mint?`
-    - [x] `nft-transfer?`
-    - [x] `not`
-    - [x] `ok`
-    - [x] `or`
-    - [x] `pow`
-    - [x] `print`
-    - [x] `replace-at?`
-    - [x] `slice?`
-    - [x] `some`
-    - [x] `stx-account`
-    - [x] `stx-burn?`
-    - [x] `stx-get-balance`
-    - [x] `stx-transfer?`
-    - [ ] `try!`
-    - [x] `tuple`
-    - [ ] `unwrap!`
-    - [x] `unwrap-panic`
-    - [x] `var-get`
-    - [x] `var-set`
-    - [x] `xor`
-  - Variables: 12/12 ![100%](https://progress-bar.dev/100)
-    - [x] `block-height`
-    - [x] `burn-block-height`
-    - [x] `chain-id`
-    - [x] `contract-caller`
-    - [x] `false`
-    - [x] `is-in-mainnet`
-    - [x] `is-in-regtest`
-    - [x] `none`
-    - [x] `stx-liquid-supply`
-    - [x] `true`
-    - [x] `tx-sender`
-    - [x] `tx-sponsor?`
+
 ### Total: 121 / 131 ![92%](https://progress-bar.dev/92)
   - Functions: 109 / 119 ![92%](https://progress-bar.dev/92)
     - [x] `*`
@@ -209,6 +125,92 @@
     - [x] `unwrap-err-panic`
     - [x] `unwrap-panic`
     - [x] `use-trait`
+    - [x] `var-get`
+    - [x] `var-set`
+    - [x] `xor`
+  - Variables: 12/12 ![100%](https://progress-bar.dev/100)
+    - [x] `block-height`
+    - [x] `burn-block-height`
+    - [x] `chain-id`
+    - [x] `contract-caller`
+    - [x] `false`
+    - [x] `is-in-mainnet`
+    - [x] `is-in-regtest`
+    - [x] `none`
+    - [x] `stx-liquid-supply`
+    - [x] `true`
+    - [x] `tx-sender`
+    - [x] `tx-sponsor?`
+
+### For Boot Contracts: 79 / 82 ![96%](https://progress-bar.dev/96)
+  - Functions: 67/70 ![96%](https://progress-bar.dev/96)
+    - [x] `*`
+    - [x] `+`
+    - [x] `-`
+    - [x] `/`
+    - [x] `<`
+    - [x] `<=`
+    - [x] `>`
+    - [x] `>=`
+    - [x] `and`
+    - [x] `append`
+    - [x] `as-contract`
+    - [x] `as-max-len?`
+    - [ ] `asserts!`
+    - [x] `begin`
+    - [x] `buff-to-uint-be`
+    - [x] `concat`
+    - [x] `default-to`
+    - [x] `define-constant`
+    - [x] `define-data-var`
+    - [x] `define-fungible-token`
+    - [x] `define-map`
+    - [x] `define-non-fungible-token`
+    - [x] `define-private`
+    - [x] `define-public`
+    - [x] `define-read-only`
+    - [x] `element-at`
+    - [x] `err`
+    - [x] `filter`
+    - [x] `fold`
+    - [x] `ft-mint?`
+    - [x] `ft-transfer?`
+    - [x] `get`
+    - [x] `get-block-info?`
+    - [x] `hash160`
+    - [x] `if`
+    - [x] `is-eq`
+    - [x] `is-none`
+    - [x] `is-some`
+    - [x] `len`
+    - [x] `let`
+    - [x] `list`
+    - [x] `log2`
+    - [x] `map-delete`
+    - [x] `map-get?`
+    - [x] `map-insert`
+    - [x] `map-set`
+    - [x] `match`
+    - [x] `merge`
+    - [x] `nft-get-owner?`
+    - [x] `nft-mint?`
+    - [x] `nft-transfer?`
+    - [x] `not`
+    - [x] `ok`
+    - [x] `or`
+    - [x] `pow`
+    - [x] `print`
+    - [x] `replace-at?`
+    - [x] `slice?`
+    - [x] `some`
+    - [x] `stx-account`
+    - [x] `stx-burn?`
+    - [x] `stx-get-balance`
+    - [x] `stx-transfer?`
+    - [ ] `try!`
+    - [x] `tuple`
+    - [ ] `unwrap!`
+    - [x] `unwrap-panic`
     - [x] `var-get`
     - [x] `var-set`
     - [x] `xor`
