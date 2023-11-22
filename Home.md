@@ -6,8 +6,8 @@
 ![clarity-wasm-logo](https://github.com/stacks-network/clarity-wasm/assets/1473715/7dc41803-9595-44dc-8dc0-30a9c803dafc)
 
 ## Implementation Status
-### For Boot Contracts: 78 / 82 ![95%](https://progress-bar.dev/95)
-  - Functions: 66/70 ![94%](https://progress-bar.dev/94)
+### For Boot Contracts: 79 / 82 ![96%](https://progress-bar.dev/96)
+  - Functions: 67/70 ![96%](https://progress-bar.dev/96)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -54,7 +54,7 @@
     - [x] `map-get?`
     - [x] `map-insert`
     - [x] `map-set`
-    - [ ] `match`
+    - [x] `match`
     - [x] `merge`
     - [x] `nft-get-owner?`
     - [x] `nft-mint?`
@@ -91,8 +91,8 @@
     - [x] `true`
     - [x] `tx-sender`
     - [x] `tx-sponsor?`
-### Total: 120 / 131 ![92%](https://progress-bar.dev/92)
-  - Functions: 108 / 119 ![91%](https://progress-bar.dev/91)
+### Total: 121 / 131 ![92%](https://progress-bar.dev/92)
+  - Functions: 109 / 119 ![92%](https://progress-bar.dev/92)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -168,7 +168,7 @@
     - [x] `map-get?`
     - [x] `map-insert`
     - [x] `map-set`
-    - [ ] `match`
+    - [x] `match`
     - [x] `merge`
     - [x] `mod`
     - [x] `nft-burn?`
