@@ -7,8 +7,8 @@
 
 ## Implementation Status
 
-### Total: 121 / 131 ![92%](https://progress-bar.dev/92)
-  - Functions: 109 / 119 ![92%](https://progress-bar.dev/92)
+### Total: 123 / 131 ![94%](https://progress-bar.dev/94)
+  - Functions: 111 / 119 ![93%](https://progress-bar.dev/93)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -115,12 +115,12 @@
     - [x] `stx-get-balance`
     - [x] `stx-transfer-memo?`
     - [x] `stx-transfer?`
-    - [ ] `to-consensus-buff?`
+    - [x] `to-consensus-buff?`
     - [x] `to-int`
     - [x] `to-uint`
     - [ ] `try!`
     - [x] `tuple`
-    - [ ] `unwrap!`
+    - [x] `unwrap!`
     - [ ] `unwrap-err!`
     - [x] `unwrap-err-panic`
     - [x] `unwrap-panic`
@@ -142,8 +142,8 @@
     - [x] `tx-sender`
     - [x] `tx-sponsor?`
 
-### For Boot Contracts: 79 / 82 ![96%](https://progress-bar.dev/96)
-  - Functions: 67/70 ![96%](https://progress-bar.dev/96)
+### For Boot Contracts: 80 / 82 ![98%](https://progress-bar.dev/98)
+  - Functions: 68/70 ![97%](https://progress-bar.dev/97)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -209,7 +209,7 @@
     - [x] `stx-transfer?`
     - [ ] `try!`
     - [x] `tuple`
-    - [ ] `unwrap!`
+    - [x] `unwrap!`
     - [x] `unwrap-panic`
     - [x] `var-get`
     - [x] `var-set`
