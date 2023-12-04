@@ -7,8 +7,8 @@
 
 ## Implementation Status
 
-### Total: 123 / 131 ![94%](https://progress-bar.dev/94)
-  - Functions: 111 / 119 ![93%](https://progress-bar.dev/93)
+### Total: 125 / 131 ![95%](https://progress-bar.dev/95)
+  - Functions: 113 / 119 ![95%](https://progress-bar.dev/95)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -64,8 +64,8 @@
     - [x] `hash160`
     - [x] `if`
     - [x] `impl-trait`
-    - [ ] `index-of`
-    - [ ] `index-of?`
+    - [x] `index-of`
+    - [x] `index-of?`
     - [x] `int-to-ascii`
     - [ ] `int-to-utf8`
     - [x] `is-eq`
