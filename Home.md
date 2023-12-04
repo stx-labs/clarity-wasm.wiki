@@ -64,8 +64,8 @@
     - [x] `hash160`
     - [x] `if`
     - [x] `impl-trait`
-    - [x] `index-of`
-    - [x] `index-of?`
+    - [ ] `index-of`
+    - [ ] `index-of?`
     - [x] `int-to-ascii`
     - [ ] `int-to-utf8`
     - [x] `is-eq`
