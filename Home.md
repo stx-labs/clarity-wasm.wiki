@@ -7,8 +7,8 @@
 
 ## Implementation Status
 
-### Total: 125 / 131 ![95%](https://progress-bar.dev/95)
-  - Functions: 113 / 119 ![95%](https://progress-bar.dev/95)
+### Total: 126 / 131 ![96%](https://progress-bar.dev/96)
+  - Functions: 114 / 119 ![96%](https://progress-bar.dev/96)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -121,7 +121,7 @@
     - [ ] `try!`
     - [x] `tuple`
     - [x] `unwrap!`
-    - [ ] `unwrap-err!`
+    - [x] `unwrap-err!`
     - [x] `unwrap-err-panic`
     - [x] `unwrap-panic`
     - [x] `use-trait`
