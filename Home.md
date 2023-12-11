@@ -7,8 +7,8 @@
 
 ## Implementation Status
 
-### Total: 126 / 131 ![96%](https://progress-bar.dev/96)
-  - Functions: 114 / 119 ![96%](https://progress-bar.dev/96)
+### Total: 124 / 131 ![95%](https://progress-bar.dev/95)
+  - Functions: 112 / 119 ![94%](https://progress-bar.dev/94)
     - [x] `*`
     - [x] `+`
     - [x] `-`
