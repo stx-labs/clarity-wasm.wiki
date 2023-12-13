@@ -7,8 +7,8 @@
 
 ## Implementation Status
 
-### Total: 124 / 131 ![95%](https://progress-bar.dev/95)
-  - Functions: 112 / 119 ![94%](https://progress-bar.dev/94)
+### Total: 128 / 131 ![98%](https://progress-bar.dev/98)
+  - Functions: 116 / 119 ![97%](https://progress-bar.dev/97)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -21,7 +21,7 @@
     - [x] `append`
     - [x] `as-contract`
     - [x] `as-max-len?`
-    - [ ] `asserts!`
+    - [x] `asserts!`
     - [x] `at-block`
     - [x] `begin`
     - [x] `bit-and`
@@ -64,8 +64,8 @@
     - [x] `hash160`
     - [x] `if`
     - [x] `impl-trait`
-    - [ ] `index-of`
-    - [ ] `index-of?`
+    - [x] `index-of`
+    - [x] `index-of?`
     - [x] `int-to-ascii`
     - [ ] `int-to-utf8`
     - [x] `is-eq`
@@ -118,7 +118,7 @@
     - [x] `to-consensus-buff?`
     - [x] `to-int`
     - [x] `to-uint`
-    - [ ] `try!`
+    - [x] `try!`
     - [x] `tuple`
     - [x] `unwrap!`
     - [x] `unwrap-err!`
@@ -142,8 +142,8 @@
     - [x] `tx-sender`
     - [x] `tx-sponsor?`
 
-### For Boot Contracts: 80 / 82 ![98%](https://progress-bar.dev/98)
-  - Functions: 68/70 ![97%](https://progress-bar.dev/97)
+### For Boot Contracts: 82 / 82 ![100%](https://progress-bar.dev/100)
+  - Functions: 70/70 ![100%](https://progress-bar.dev/100)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -156,7 +156,7 @@
     - [x] `append`
     - [x] `as-contract`
     - [x] `as-max-len?`
-    - [ ] `asserts!`
+    - [x] `asserts!`
     - [x] `begin`
     - [x] `buff-to-uint-be`
     - [x] `concat`
@@ -207,7 +207,7 @@
     - [x] `stx-burn?`
     - [x] `stx-get-balance`
     - [x] `stx-transfer?`
-    - [ ] `try!`
+    - [x] `try!`
     - [x] `tuple`
     - [x] `unwrap!`
     - [x] `unwrap-panic`
