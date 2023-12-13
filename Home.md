@@ -7,8 +7,8 @@
 
 ## Implementation Status
 
-### Total: 128 / 131 ![98%](https://progress-bar.dev/98)
-  - Functions: 116 / 119 ![97%](https://progress-bar.dev/97)
+### Total: 129 / 131 ![98.5%](https://progress-bar.dev/98)
+  - Functions: 117 / 119 ![98.3%](https://progress-bar.dev/98)
     - [x] `*`
     - [x] `+`
     - [x] `-`
@@ -67,7 +67,7 @@
     - [x] `index-of`
     - [x] `index-of?`
     - [x] `int-to-ascii`
-    - [ ] `int-to-utf8`
+    - [x] `int-to-utf8`
     - [x] `is-eq`
     - [x] `is-err`
     - [x] `is-none`
