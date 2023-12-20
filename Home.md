@@ -5,6 +5,9 @@
 
 ![clarity-wasm-logo](https://github.com/stacks-network/clarity-wasm/assets/1473715/7dc41803-9595-44dc-8dc0-30a9c803dafc)
 
+## Resources
+- [WebAssembly Instruction Reference](https://developer.mozilla.org/en-US/docs/WebAssembly/Reference)
+
 ## Implementation Status
 
 ### Total: 131 / 131 ![100%](https://progress-bar.dev/100)
